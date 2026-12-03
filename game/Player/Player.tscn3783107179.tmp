@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://d1ucxt6cg1t68"]
+
+[ext_resource type="Script" uid="uid://dl70cuogtd2fx" path="res://Player/Player.gd" id="1_3qydi"]
+[ext_resource type="SpriteFrames" uid="uid://8g38ui30xpqi" path="res://assets/Tech Dungeon Roguelite - Asset Pack (DEMO)/Players/player_sprite_frames.tres" id="2_q3lat"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_mti6b"]
+height = 22.0
+
+[node name="Player" type="CharacterBody2D" unique_id=869354305]
+script = ExtResource("1_3qydi")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2080692765]
+sprite_frames = ExtResource("2_q3lat")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1576376073]
+position = Vector2(0, 4)
+shape = SubResource("CapsuleShape2D_mti6b")

@@ -1,0 +1,18 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://8g38ui30xpqi"]
+
+[ext_resource type="Texture2D" uid="uid://dviowv0q827e3" path="res://assets/Tech Dungeon Roguelite - Asset Pack (DEMO)/Players/players blue x1.png" id="1_u4k4a"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_twcfx"]
+atlas = ExtResource("1_u4k4a")
+region = Rect2(0, 0, 32, 34)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_twcfx")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
