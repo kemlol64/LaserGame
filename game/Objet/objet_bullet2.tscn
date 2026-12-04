@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dffts86gnpad5"]
+
+[ext_resource type="Script" uid="uid://df4escyat8ir3" path="res://Objet/Class_objet.gd" id="1_bvmu3"]
+[ext_resource type="Texture2D" uid="uid://0adynu762e7d" path="res://Laser Sprites/08.png" id="2_bvmu3"]
+[ext_resource type="PackedScene" uid="uid://d1qbvtoslv1xn" path="res://Bullet/Resources/bullet3.tscn" id="3_m6wcm"]
+[ext_resource type="Texture2D" uid="uid://br2gyi5ec04er" path="res://Laser Sprites/06.png" id="4_0wjwj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mti6b"]
+
+[node name="Objet" type="Area2D" unique_id=1203370750]
+script = ExtResource("1_bvmu3")
+type = "bullet"
+icon = ExtResource("2_bvmu3")
+bullet_scene = ExtResource("3_m6wcm")
+Damage = 20.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=693809730]
+position = Vector2(1, 0)
+scale = Vector2(0.16406253, 0.15234375)
+texture = ExtResource("4_0wjwj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1783167228]
+shape = SubResource("RectangleShape2D_mti6b")

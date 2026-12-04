@@ -9,9 +9,14 @@ height = 22.0
 [node name="Player" type="CharacterBody2D" unique_id=869354305]
 script = ExtResource("1_3qydi")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2080692765]
-sprite_frames = ExtResource("2_q3lat")
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1576376073]
 position = Vector2(0, 4)
 shape = SubResource("CapsuleShape2D_mti6b")
+
+[node name="Pivot" type="Node2D" parent="." unique_id=986327226]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Pivot" unique_id=2080692765]
+sprite_frames = ExtResource("2_q3lat")
+
+[node name="BulletSpawn" type="Marker2D" parent="Pivot" unique_id=964059656]
+position = Vector2(14, 3)

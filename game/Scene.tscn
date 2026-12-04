@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://b284s4c6tyev5"]
+
+[ext_resource type="PackedScene" uid="uid://d1ucxt6cg1t68" path="res://Player/Player.tscn" id="1_j2eoc"]
+[ext_resource type="PackedScene" uid="uid://d3sr2chhl25o8" path="res://Objet/objet_bullet1.tscn" id="2_dob7g"]
+[ext_resource type="PackedScene" uid="uid://c67jcxhn2bgkp" path="res://Objet/objet_bullet3.tscn" id="3_tysh6"]
+[ext_resource type="PackedScene" uid="uid://c41tjy311f3ea" path="res://BonusMalus/Poison.tscn" id="4_dob7g"]
+[ext_resource type="PackedScene" uid="uid://dffts86gnpad5" path="res://Objet/objet_bullet2.tscn" id="4_q6i3i"]
+[ext_resource type="PackedScene" uid="uid://cdd1sftnyewvu" path="res://BonusMalus/ViePlus.tscn" id="5_tysh6"]
+[ext_resource type="PackedScene" uid="uid://qn6730l1d2ut" path="res://BonusMalus/ExpPlus.tscn" id="7_rjlwc"]
+
+[node name="Node2D" type="Node2D" unique_id=1566433999]
+
+[node name="Player" parent="." unique_id=869354305 instance=ExtResource("1_j2eoc")]
+position = Vector2(214, 94)
+
+[node name="Objet" parent="." unique_id=1203370750 instance=ExtResource("2_dob7g")]
+position = Vector2(128, 119)
+
+[node name="Objet2" parent="." unique_id=1717940289 instance=ExtResource("3_tysh6")]
+position = Vector2(226, 162)
+
+[node name="Objet3" parent="." unique_id=1914316558 instance=ExtResource("4_q6i3i")]
+position = Vector2(140, 163)
+
+[node name="Node2D" parent="." unique_id=351682496 instance=ExtResource("5_tysh6")]
+position = Vector2(67, 150)
+
+[node name="Node2D2" parent="." unique_id=793451333 instance=ExtResource("4_dob7g")]
+position = Vector2(30, 116)
+
+[node name="Node2D3" parent="." unique_id=1908743156 instance=ExtResource("7_rjlwc")]
+position = Vector2(102, 192)

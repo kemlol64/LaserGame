@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://qn6730l1d2ut"]
+
+[ext_resource type="Script" uid="uid://bvt6kns81roab" path="res://BonusMalus/Scripts/Class_bonusMalus.gd" id="1_extjv"]
+[ext_resource type="Texture2D" uid="uid://csaruixhv4218" path="res://freeasset/2D Pixel Dungeon Asset Pack/items and trap_animation/coin/coin_1.png" id="3_dni0b"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4kxuq"]
+
+[node name="Node2D" type="Area2D" unique_id=351682496]
+script = ExtResource("1_extjv")
+score = 150
+icon = ExtResource("3_dni0b")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=620097368]
+position = Vector2(-7, 7)
+scale = Vector2(0.71875, 0.640625)
+texture = ExtResource("3_dni0b")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2120521684]
+position = Vector2(-7, 7)
+shape = SubResource("CircleShape2D_4kxuq")

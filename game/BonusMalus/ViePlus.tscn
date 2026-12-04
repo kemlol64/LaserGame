@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cdd1sftnyewvu"]
+
+[ext_resource type="Script" uid="uid://bvt6kns81roab" path="res://BonusMalus/Scripts/Class_bonusMalus.gd" id="1_yegk1"]
+[ext_resource type="Texture2D" uid="uid://cytju4wkpt6ql" path="res://freeasset/2D Pixel Dungeon Asset Pack/items and trap_animation/flasks/flasks_3_3.png" id="2_wkgfr"]
+[ext_resource type="Texture2D" uid="uid://bofyde4egkfhj" path="res://freeasset/2D Pixel Dungeon Asset Pack/items and trap_animation/flasks/flasks_3_2.png" id="3_wkgfr"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4kxuq"]
+
+[node name="Node2D" type="Area2D" unique_id=351682496]
+script = ExtResource("1_yegk1")
+health_change = 20.0
+icon = ExtResource("2_wkgfr")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=620097368]
+position = Vector2(3.6249995, 2.9375007)
+scale = Vector2(1.171875, 1.1328125)
+texture = ExtResource("3_wkgfr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2120521684]
+position = Vector2(3, 5)
+shape = SubResource("CircleShape2D_4kxuq")
